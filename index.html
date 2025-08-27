@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link  rel="stylesheet"  href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+
+    <script src="https://kit.fontawesome.com/9adb8a0d23.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Coffee Website</title>
+</head>
+
+<body>
+    <!-- header navbar  -->
+    <header>
+        <nav class="navbar section-content">
+            <div class="logo">
+                <h1>☕Coffee</h1>
+            </div>
+            <div class="nav-items">
+
+                <ul class="nav-list">
+                    <button id="menu-close"><i class="fa-solid fa-xmark"></i>
+                    </button>
+                    <li class="nav-item"><a href="#home">Home</a></li>
+                    <li class="nav-item"><a href="#about">About</a></li>
+                    <li class="nav-item"><a href="#menu">Menu <i class="fa-solid fa-caret-down"></i></a>
+                    <div class="dropdown-menu">
+                        <ul>
+                            <li><a href="#hot-beverages">hot beverages</a></li>
+                            <li><a href="#hot-beverages">cold beverages</a></li>
+                            <li><a href="#hot-beverages">refreshment</a></li>
+                            <li><a href="#hot-beverages">desserts</a></li>
+                            <li><a href="#hot-beverages">Burger frenchfries</a></li>
+                            <li><a href="#hot-beverages">special combo</a></li>
+                        </ul>
+                    </div>
+                    </li>
+                    <li class="nav-item"><a href="#testimonial">Testimonials</a></li>
+                    <li class="nav-item"><a href="#gallery">Gallery</a></li>
+                    <li class="nav-item"><a href="#contact">Contact</a></li>
+                </ul>
+                <button id="menu-open"><i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <!-- hero section  -->
+        <section id="Home" class="hero-section">
+            <div class="section-content">
+                <div class="hero-details">
+                    <h1 class="title">Best Coffee</h1>
+                    <h2 class="subtitle">Make your day great with our special coffee!</h2>
+                    <p class="description">
+                        Welcome to our coffee pradise where every bean tells a story and every cup sparks joy.</p>
+                    <div class="buttons">
+                        <button class="order-now">Order Now</button>
+                        <button class="contact-us">Contact Us</button>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="./images/coffee-hero-section.png" alt="hero">
+                </div>
+            </div>
+        </section>
+        <!-- about section  -->
+        <section id="about" class="about">
+            <div class="section-content">
+                <div class="about-img">
+                    <img src="./images/about-image.jpg" alt="about">
+                </div>
+                <div class="about-text">
+                    <h1 class="title">About Us</h1>
+                    <p class="description">
+                        Lorem ipsum dolor Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quod, laudantium.
+                        sit Lorem ipsum dolor sit amet consectetur adipisicing elit. Provident architecto, recusandae
+                        odio ipsum debitis ratione necessitatibus accusantium, iste in excepturi ut nostrum quibusdam
+                        beatae eum inventore. Similique placeat quaerat corporis? amet consectetur adipisicing elit.
+                        Blanditiis architecto soluta praesentium id laudantium quidem eum error consequuntur vitae
+                        pariatur.
+                    </p>
+                    <button><i class="fa fa-brand fa-facebook"></i></button>
+                    <button><i class="fa fa-brand fa-instagram"></i></button>
+                    <button><i class="fa fa-brand fa-twitter"></i></button>
+                </div>
+            </div>
+        </section>
+        <!-- menu section  -->
+        <section id="menu" class="menu">
+            <div class="section-content">
+                <h1 class="title">
+                    Our Menu
+                </h1>
+                <div class="menu-items">
+                    <div id="hot-beverages" class="menu-item">
+                        <div class="item-img">
+                            <img src="./images/hot-beverages.png" alt="item" srcset="">
+                        </div>
+                        <div class="item-content">
+                            <h2 class="title">hot beverages</h2>
+                            <p class="description">Lorem ipsum dolor sit amet consectetur adipisicing elit. Saepe,
+                                pariatur labore possimus tempore illum architecto reprehenderit suscipit alias ullam
+                                accusantium!</p>
+                        </div>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="item-img">
+                            <img src="./images/cold-beverages.png" alt="item" srcset="">
+                        </div>
+                        <div class="item-content">
+                            <h2 class="title">cold beverages</h2>
+                            <p class="description">Lorem ipsum dolor sit amet consectetur adipisicing elit. Saepe,
+                                pariatur labore possimus tempore illum architecto reprehenderit suscipit alias ullam
+                                accusantium!</p>
+                        </div>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="item-img">
+                            <img src="./images/refreshment.png" alt="item" srcset="">
+                        </div>
+                        <div class="item-content">
+                            <h2 class="title">refreshment</h2>
+                            <p class="description">Lorem ipsum dolor sit amet consectetur adipisicing elit. Saepe,
+                                pariatur labore possimus tempore illum architecto reprehenderit suscipit alias ullam
+                                accusantium!</p>
+                        </div>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="item-img">
+                            <img src="./images/desserts.png" alt="item" srcset="">
+                        </div>
+                        <div class="item-content">
+                            <h2 class="title">desserts</h2>
+                            <p class="description">Lorem ipsum dolor sit amet consectetur adipisicing elit. Saepe,
+                                pariatur labore possimus tempore illum architecto reprehenderit suscipit alias ullam
+                                accusantium!</p>
+                        </div>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="item-img">
+                            <img src="./images/burger-frenchfries.png" alt="item" srcset="">
+                        </div>
+                        <div class="item-content">
+                            <h2 class="title">burger frenchfries</h2>
+                            <p class="description">Lorem ipsum dolor sit amet consectetur adipisicing elit. Saepe,
+                                pariatur labore possimus tempore illum architecto reprehenderit suscipit alias ullam
+                                accusantium!</p>
+                        </div>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="item-img">
+                            <img src="./images/special-combo.png" alt="item" srcset="">
+                        </div>
+                        <div class="item-content">
+                            <h2 class="title">special combo</h2>
+                            <p class="description">Lorem ipsum dolor sit amet consectetur adipisicing elit. Saepe,
+                                pariatur labore possimus tempore illum architecto reprehenderit suscipit alias ullam
+                                accusantium!</p>
+                        </div>
+                    </div>
+
+
+                </div>
+            </div>
+        </section>
+        <!-- testimonial section  -->
+        <section id="testimonial" class="testimonials-section">
+            <h1 class="title">Testimonials</h1>
+            <div class="section-content">
+                <div class="slider-container swiper">
+                    <div class="slider-wrapper">
+                        <ul class="testimonials-list swiper-wrapper">
+                            <li class="testimonial swiper-slide">
+                                <img class="user-image" src="./images/user-1.jpg" alt="">
+                                <h3 class="name">Sarah Johnson</h3>
+                                <i>"Lorem ipsum dolor sit amet, consectetur adipisicing elit. Suscipit, maxime."</i>
+                            </li>
+                            <li class="testimonial swiper-slide">
+                                <img class="user-image" src="./images/user-2.jpg" alt="">
+                                <h3 class="name">Johnson</h3>
+                                <i>"Lorem ipsum dolor sit amet, consectetur adipisicing elit. Suscipit, maxime."</i>
+                            </li>
+                            <li class="testimonial swiper-slide">
+                                <img class="user-image" src="./images/user-3.jpg" alt="">
+                                <h3 class="name">Carlo</h3>
+                                <i>"Lorem ipsum dolor sit amet, consectetur adipisicing elit. Suscipit, maxime."</i>
+                            </li>
+                            <li class="testimonial swiper-slide">
+                                <img class="user-image" src="./images/user-4.jpg" alt="">
+                                <h3 class="name">Sarah Johnson</h3>
+                                <i>"Lorem ipsum dolor sit amet, consectetur adipisicing elit. Suscipit, maxime."</i>
+                            </li>
+                            <li class="testimonial swiper-slide">
+                                <img class="user-image" src="./images/user-5.jpg" alt="">
+                                <h3 class="name"> Johnson</h3>
+                                <i>"Lorem ipsum dolor sit amet, consectetur adipisicing elit. Suscipit, maxime."</i>
+                            </li>
+                        
+                        </ul>
+                        <div class="swiper-pagination"></div>
+                        <div class="swiper-button-prev swiper-slider-button"></div>
+                        <div class="swiper-button-next swiper-slider-button"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Gallery section  -->
+        <section id="gallery"  class="gallery">
+            <div class="section-content">
+                <div class="gallery-wrapper">
+                    <h1 class="title">Gallery</h1>
+                    <div class="gallery-img-container">
+                        <div class="gallery-img">
+                            <img src="./images/gallery-1.jpg" alt="">
+                        </div>
+
+                        <div class="gallery-img">
+                            <img src="./images/gallery-2.jpg" alt="">
+                        </div>
+                        <div class="gallery-img">
+                            <img src="./images/gallery-3.jpg" alt="">
+                        </div>
+                        <div class="gallery-img">
+                            <img src="./images/gallery-4.jpg" alt="">
+                        </div>
+                        <div class="gallery-img">
+                            <img src="./images/gallery-5.jpg" alt="">
+                        </div>
+                        <div class="gallery-img">
+                            <img src="./images/gallery-6.jpg" alt="">
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- contact-us section  -->
+        <section id="contact" class="contact-us-section">
+            <div class="section-content">
+                <div class="contact-us-wrapper">
+                    <h1 class="title">Contact Us</h1>
+                    <div class="contact-us-container">
+                        <div class="contact-list-container">
+                            <p><i class="fa-solid fa-location-dot"></i> Near 26 area wah cantt, pakistan</p>
+                            <p><i class="fa-solid fa-envelope"></i> info@coffeeshop.com</p>
+                            <p><i class="fa-solid fa-phone"></i> (021) 930 034 48</p>
+                            <p><i class="fa-solid fa-clock"></i> Monday - Friday 9:00 AM - 5:00 PM</p>
+                            <p><i class="fa-solid fa-clock"></i> Saturday 10:00 AM - 3:00 PM</p>
+                            <p><i class="fa-solid fa-clock"></i> Sunday, Closed</p>
+                            <p><i class="fa-solid fa-earth"></i> www.coffeeshopwebsite.com</p>
+                        </div>
+                        <div class="contact-form-container">
+                            <input type="text" placeholder="Enter Your Name">
+                            <input type="email" placeholder="Enter Your Email">
+                            <textarea name="" id="" cols="50" rows="5" placeholder="Enter Your Message"></textarea>
+                            <button class="submit">Submit</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- footer section  -->
+        <section class="footer">
+            <div class="section-content">
+                <div class="footer-wrapper">
+                    <div class="left-text-container">
+                        <p>&copy; 2024 Coffee Shop
+                        </p>
+                    </div>
+                    <div class="footer-brands">
+                        <button><i class="fa fa-brand fa-facebook"></i></button>
+                        <button><i class="fa fa-brand fa-instagram"></i></button>
+                        <button><i class="fa fa-brand fa-twitter"></i></button>
+
+                    </div>
+                    <div class="right-text-container">
+                        Privacy Policy &middot; Refund Policy
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
